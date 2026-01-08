@@ -2,7 +2,7 @@
 
 A lightweight, offline-capable literature clock optimized for eReaders (specifically Tolino Vision 2) using the Fully Kiosk Browser.
 
-The website is designed to be used in Fullscreen mode and uses simple HTML, CSS, and JavaScript to support the older browser engines often found on these devices.
+The website is designed to be used in Fullscreen mode and uses simple HTML, CSS, and JavaScript.
 
 ## Features
 - Displays literary quotes matching the current time.
@@ -26,7 +26,6 @@ This project relies on the method described in the following tutorial (German) t
 *   `z_simple.ink.launcher.1.2.apk`
 *   `z_org.brandroid.openmanager_212.apk`
 *   `Fully-Kiosk-Browser-v1.44.1.apk` (or similar version)
-*   
 
 The Fully Kiosk Browser must be downloaded separately from the [Fully Kiosk website](https://www.fully-kiosk.com/files/2021/10/Fully-Kiosk-Browser-v1.44.1.apk). This is the version for Android 4.4, which is not longer supported by newer versions of the app.
 Further infos here: [FAQ on Android 4.4 support](https://www.fully-kiosk.com/en/#faq-android44)
@@ -110,14 +109,14 @@ adb install path/to/Fully-Kiosk-Browser-v1.44.1.apk
 Once you have your browser (Fully Kiosk) installed:
 
 1.  Connect your Tolino to your computer via USB.
-2.  Copy the entire `simple_tolino_clock` folder to the root of the Tolino's storage.
+2.  Copy the entire `simple-tolino-literature-clock` folder to the root of the Tolino's storage.
 3.  Disconnect USB.
 4.  On the Tolino, open **Fully Kiosk Browser**.
 5.  Enter the URL: 
     ```
-    file:///sdcard/simple_tolino_clock/index.html
+    file:///sdcard/simple-tolino-literature-clock/index.html
     ```
-    *(Note: The path might vary. It could be `/mnt/sdcard/...` depending on the device OS version).*
+    or use the Pick a file option in Fully Kiosk to navigate to the `index.html` file.
 
 ## Credits & Inspiration
 
