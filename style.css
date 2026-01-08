@@ -97,10 +97,10 @@ html, body {
     margin-bottom: 1.5rem;
 }
 
+/* Highlighted time words: bold and underline*/
 .time-highlight {
     font-weight: bold;
-    /* On eInk, bold is the cleanest way to highlight. 
-       Avoid light grays as they may dither. */
+    text-decoration: underline;
 }
 
 #quote-source {

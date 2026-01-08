@@ -109,8 +109,6 @@
 
             var time = parts[0];
             var quoteTimePhrase = parts[2];
-            // Reconstruct Quote if it contained pipes (naive approach, assume last 3 columns are Title, Author, SFW)
-            // Actually, let's stick to index, assuming strict format.
             var quoteText = parts[3];
             var title = parts[4];
             var author = parts[5];
@@ -131,9 +129,6 @@
     }
 
     function checkLoaded() {
-        // If we have at least one language loaded, we can start showing something?
-        // Or wait for both if 'both' is selected?
-        // Let's just update immediately if we have data.
         if (loaded.en || loaded.de) {
             updateQuote(true);
         }
@@ -178,9 +173,6 @@
             } else if (hasDe) {
                 langToUse = 'de';
             } else {
-                // Neither has quotes for this specific minute
-                // Fallback strategy?
-                // Try to find ANY quote? Or show "No quote"?
                 handleNoQuote(currentMinuteStr);
                 return;
             }
