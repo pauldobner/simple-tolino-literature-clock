@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Literature Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Bar with Clock -->
+    <div id="top-bar">
+        <div id="small-clock" class="hidden">00:00</div>
+        <div id="settings-btn">⚙</div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-container">
+        <div id="content-wrapper">
+            <div id="quote-container">
+                <p id="quote-text">Loading library...</p>
+                <cite id="quote-source">
+                    <span id="book-title"></span>
+                    <span id="author-separator" class="hidden"> — </span>
+                    <span id="author-name"></span>
+                </cite>
+            </div>
+        </div>
+        <div id="error-message" class="hidden"></div>
+    </div>
+
+    <!-- Settings Overlay -->
+    <div id="settings-overlay" class="hidden">
+        <div class="settings-content">
+            <h2>Settings</h2>
+            
+            <div class="setting-group">
+                <label for="lang-select">Language / Sprache</label>
+                <select id="lang-select">
+                    <option value="en">English</option>
+                    <option value="de">Deutsch</option>
+                    <option value="both">English & Deutsch</option>
+                </select>
+            </div>
+
+            <div class="setting-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="show-clock-chk">
+                    Show Clock / Uhr anzeigen
+                </label>
+            </div>
+
+            <button id="close-settings">Save & Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
